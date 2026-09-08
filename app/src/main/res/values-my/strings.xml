@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Build Talk</string>
+    <string name="developer_name">ကိုအောင်</string>
+    <string name="login_title">ကြိုဆိုပါသည်</string>
+    <string name="email_or_username">အီးမေးလ် / အသုံးပြုသူအမည်</string>
+    <string name="password">စကားဝှက်</string>
+    <string name="btn_login">ဝင်ရောက်မည်</string>
+    <string name="btn_signup">အကောင့်သစ်ဖွင့်မည်</string>
+    <string name="btn_google_login">Google ဖြင့် ဝင်ရောက်မည်</string>
+    <string name="ptt_button">ဖိပြီး ပြောပါ</string>
+    <string name="tab_walkie_talkie">ဝေါ်ကီတော်ကီ</string>
+    <string name="tab_chat">စာတိုစကားပြော</string>
+    <string name="tab_contact">မိတ်ဆွေများ</string>
+</resources>

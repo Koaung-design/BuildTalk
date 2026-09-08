@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BuildTalk" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/grand_gold_primary</item>
+        <item name="colorPrimaryVariant">@color/grand_gold_dark</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="android:windowBackground">@color/bg_dark_main</item>
+        <item name="android:statusBarColor">@color/bg_dark_main</item>
+    </style>
+</resources>

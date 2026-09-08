@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black_primary"
+    android:padding="24dp">
+
+    <!-- ခေါင်းစဉ် -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ကျေးဇူးပြု၍ ဘာသာစကားရွေးချယ်ပါ။"
+        android:textColor="@color/white_primary"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="80dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- မြန်မာ (ရွေးချယ်ထားသော အခြေအနေ - Emoji Flag) -->
+    <Button
+        android:id="@+id/btnMyanmar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/bg_button_selected"
+        android:text="🇲🇲 မြန်မာ"
+        android:textColor="@color/white_primary"
+        android:textSize="18sp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="24dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- English (မရွေးရသေးသော အခြေအနေ - Emoji Flag) -->
+    <Button
+        android:id="@+id/btnEnglish"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_button_unselected"
+        android:text="🇬🇧 English"
+        android:textColor="@color/white_primary"
+        android:textSize="18sp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="24dp"
+        app:layout_constraintTop_toBottomOf="@id/btnMyanmar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- 中文 (မရွေးရသေးသော အခြေအနေ - Emoji Flag) -->
+    <Button
+        android:id="@+id/btnChinese"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_button_unselected"
+        android:text="🇨🇳 中文"
+        android:textColor="@color/white_primary"
+        android:textSize="18sp"
+        android:gravity="start|center_vertical"
+        android:paddingStart="24dp"
+        app:layout_constraintTop_toBottomOf="@id/btnEnglish"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- အတည်ပြုမည် ခလုတ် -->
+    <TextView
+        android:id="@+id/tvConfirm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="အတည်ပြုမည်"
+        android:textColor="@color/grand_gold"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:layout_marginBottom="40dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
